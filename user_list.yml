@@ -1,0 +1,10 @@
+ users:
+  - name: adam
+    uid: 3000
+    job: developer
+  - name: Gabriel
+    uid: 3001
+    job: manager
+  - name: lucifer
+    uid: 3002
+    job: developer
